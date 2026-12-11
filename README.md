@@ -2,9 +2,9 @@
 
 ### Computer Science Engineer | AI/ML Developer | Software Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=25&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Computer+Science+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Intelligent+Applications;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=700\&size=25\&duration=3000\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=900\&lines=Computer+Science+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Intelligent+Applications;Always+Learning+and+Building)" alt="Typing SVG" /> \</p>
+<p align="center">   <img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=25&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Computer+Science+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Intelligent+Applications;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=700\&size=25\&duration=3000\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=900\&lines=Computer+Science+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Intelligent+Applications;Always+Learning+and+Building)" alt="Typing SVG" /> </p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> \</p>
+<p align="center">   <img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> </p>
 
 ---
 
@@ -39,49 +39,50 @@
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://sreenaina-portfolio.vercel.app/](https://sreenaina-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-blue?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-blue?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
-
----
+<p align="center">
+  <a href="https://sreenaina-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/lankasreenaina">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/sreenaina.lanka/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
 
 ## 💻 Tech Stack
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,c,html,css](https://skillicons.dev/icons?i=java,python,javascript,c,html,css)" alt="Programming Languages"/>
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=java,python,javascript,c,html,css](https://skillicons.dev/icons?i=java,python,javascript,c,html,css)" alt="Programming Languages"/>
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind](https://skillicons.dev/icons?i=react,nextjs,tailwind)" alt="Frontend Technologies"/>
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind](https://skillicons.dev/icons?i=react,nextjs,tailwind)" alt="Frontend Technologies"/>
+</p>
 
 ### Backend Development
 
-\<p>
+<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" alt="Backend Technologies"/>
-\</p>
+</p>
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql](https://skillicons.dev/icons?i=mongodb,postgres,mysql)" alt="Databases"/> \</p>
+<p>   >img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql](https://skillicons.dev/icons?i=mongodb,postgres,mysql)" alt="Databases"/> </p>
 
 ### AI & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" alt="AI and ML"/>
-\</p>
+<p>
+&#x20; <img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" alt="AI and ML"/>
+</p>
 
 **Technologies & Concepts:**
 
@@ -89,7 +90,7 @@ Machine Learning • Deep Learning • Computer Vision • NLP • YOLOv8 • RT
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,aws,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,idea,aws,docker,vercel)" alt="Tools and Platforms"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,aws,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,idea,aws,docker,vercel)" alt="Tools and Platforms"/> </p>
 
 ---
 
@@ -159,15 +160,15 @@ An NLP-based application for analysing and classifying college feedback using tr
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
+<p align="center">   <img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>   <img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> </p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+</p>
 
 ---
 
@@ -182,7 +183,7 @@ An NLP-based application for analysing and classifying college feedback using tr
 
 ---
 
-\<p align="center">
-&#x20; \<h3>⭐ Building, Learning, Experimenting and Growing Through Code.\</h3>
+<p align="center">
+&#x20; <h3>⭐ Building, Learning, Experimenting and Growing Through Code.</h3>
 &#x20; Thanks for visiting my profile! 🚀
-\</p>
+</p>
