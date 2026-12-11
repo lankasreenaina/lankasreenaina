@@ -8,7 +8,7 @@ role: Full-stack Developer | Java Specialist
 location: Chennai, India
 status: Student @ VIT | Explorer of Code, AIML, and Full Stack
 
----
+
 
 ```
 
