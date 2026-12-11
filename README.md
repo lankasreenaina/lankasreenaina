@@ -57,15 +57,21 @@
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,javascript,c,html,css](https://skillicons.dev/icons?i=java,python,javascript,c,html,css)" alt="Programming Languages"/> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,c,html,css](https://skillicons.dev/icons?i=java,python,javascript,c,html,css)" alt="Programming Languages"/>
+\</p>
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind](https://skillicons.dev/icons?i=react,nextjs,tailwind)" alt="Frontend Technologies"/> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind](https://skillicons.dev/icons?i=react,nextjs,tailwind)" alt="Frontend Technologies"/>
+\</p>
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" alt="Backend Technologies"/> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" alt="Backend Technologies"/>
+\</p>
 
 ### Databases
 
@@ -153,10 +159,7 @@ An NLP-based application for analysing and classifying college feedback using tr
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
 
 ---
 
@@ -181,5 +184,5 @@ An NLP-based application for analysing and classifying college feedback using tr
 
 \<p align="center">
 &#x20; \<h3>⭐ Building, Learning, Experimenting and Growing Through Code.\</h3>
-&#x20; \<p>Thanks for visiting my profile! 🚀\</p>
+&#x20; Thanks for visiting my profile! 🚀
 \</p>
