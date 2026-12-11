@@ -6,8 +6,7 @@
 name: Lanka Sreenaina
 role: Full-stack Developer | Java Specialist
 location: Chennai, India
-status: Student @ VIT | Explorer of Code, Cloud, and Creativity
-Perfect! Here's **exactly what you need to copy and paste next** — in one go — right after the part you already added:
+status: Student @ VIT | Explorer of Code, AIML, and Full Stack
 
 ---
 
